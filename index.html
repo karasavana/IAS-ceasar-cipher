@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caesar Cipher App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <header class="card-header">
+        <div>
+            <h2>Caesar Cipher</h2>
+            <p class="byline">by: Kara Savana Sajol BSIT-3</p>
+        </div>
+    </header>
+
+    <main class="card-body">
+        <label for="text" class="label">Message</label>
+        <textarea id="text" rows="5" placeholder="Type your message here..." class="input input-text"></textarea>
+
+        <div class="row">
+            <div class="col">
+                <label for="shift" class="label">Shift</label>
+                <input type="number" id="shift" placeholder="3" step="1" value="3" class="input input-number" aria-label="Shift value">
+                <small class="muted">Use positive or negative integers. 26 ≡ 0.</small>
+            </div>
+
+            <div class="col actions">
+                <label class="label" style="visibility:hidden">Actions</label>
+                <div class="mode-toggle">
+                    <button id="encryptBtn" type="button" class="btn btn-primary">Encrypt</button>
+                    <button id="decryptBtn" type="button" class="btn btn-secondary">Decrypt</button>
+                </div>
+                <button id="clearBtn" type="button" class="btn btn-clear">Clear</button>
+            </div>
+        </div>
+
+        <label for="output" class="label">Output</label>
+        <div class="output" id="output" role="status" aria-live="polite"></div>
+    </main>
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
